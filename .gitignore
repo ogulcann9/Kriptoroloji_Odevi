@@ -1,0 +1,18 @@
+# Sanal ortam ve Python önbellekleri
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Gizli ayarlar: bağlantı bilgisi ve demo parolaları burada durur, asla Git'e girmez
+.env
+
+# Yerel veri ve loglar
+*.db
+logs/
+
+# Teslim paketi ve editör dosyaları
+dist/
+*.zip
+.vscode/
+.idea/

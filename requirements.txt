@@ -1,0 +1,6 @@
+# Yalnızca arayüz, veritabanı sürücüsü ve test aracı.
+# KURAL: Bu dosyaya hiçbir kriptografi paketi eklenmez (cryptography, pycryptodome, PyNaCl, bcrypt, passlib...).
+# Tüm kriptografik algoritmalar app/crypto_engine/ altında sıfırdan yazılmıştır.
+PyQt6==6.12.1
+psycopg[binary]==3.3.10
+pytest==9.2.0
