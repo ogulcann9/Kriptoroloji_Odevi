@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <!-- Mühür amblemi (revize 3): son derece sade bukalemun. Tek kalın çizgi bukalemuna özgü sivri miğferli başı,
+       kavisli sırtı ve karakteristik sarmal kuyruğu çizer; tek keskin göz noktası bakışı verir.
+       Zemin mat Oxford mavisi (#002147), çizgi şampanya altını (#D4AF37), göz beyaz. -->
+  <rect x="3" y="3" width="122" height="122" rx="30" fill="#002147"/>
+  <rect x="3.5" y="3.5" width="121" height="121" rx="29.5" fill="none" stroke="#ffffff" stroke-opacity="0.10"/>
+  <path d="M80 75 L108 70 L80 31 C56 33 33 50 31 74 C29 92 41 103 56 101 C70 99 73 84 63 80 C56 77 50 83 55 89"
+        fill="none" stroke="#D4AF37" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="86" cy="58" r="6.5" fill="#F8FAFC"/>
+</svg>
